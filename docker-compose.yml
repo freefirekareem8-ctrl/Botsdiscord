@@ -1,0 +1,5 @@
+services:
+  bot:
+    build: .
+    container_name: arabic-discord-music-bot
+    restart: unless-stopped
