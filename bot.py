@@ -29,7 +29,7 @@ STATS_FILE = DATA_DIR / "play_stats.json"
 VOLUME_STEP = 10
 
 # ID الشخص اللي يقدر يغيّر صورة البوت والبنر فقط (استبدله بالـ ID الحقيقي)
-IMAGE_CHANGER_ID = 123456789012345678
+IMAGE_CHANGER_ID = 1220803248164831262
 
 
 def format_duration(milliseconds: int | None) -> str:
