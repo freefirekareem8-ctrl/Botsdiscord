@@ -1,7 +1,7 @@
 """إعدادات البوت. لا تشارك توكن Discord أو هذا الملف علناً."""
 
 # توكن بوت Discord الخاص بك
-DISCORD_TOKEN = "PASTE_YOUR_DISCORD_BOT_TOKEN_HERE"
+DISCORD_TOKEN = "MTU4MzU0MDk5NjMyOTgzMjQ3MA.GPIxK2.nQxYIPBVB8yv4D01BD7oVMT6BnnP02xtB-pDeM"
 
 # بيانات عقدة Lavalink التي زوّدتني بها؛ الاتصال مشفّر عبر HTTPS/WSS على المنفذ 443.
 LAVALINK_URI = "https://lavalink.cloudewave.in:443"
